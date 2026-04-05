@@ -1,0 +1,4 @@
+(library
+ (name match_circus_core)
+ (public_name match_circus.core)
+ (libraries yojson))

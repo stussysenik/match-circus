@@ -1,0 +1,6 @@
+(executable
+ (name server)
+ (public_name match_circus)
+ (libraries match_circus.core dream tyxml)
+ (preprocess
+  (pps lwt_ppx)))
